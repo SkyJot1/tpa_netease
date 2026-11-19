@@ -1,0 +1,18 @@
+{
+  "format_version": "0.0.1",
+  "name": "delhome",
+  "description": "用法：/delhome 名字 ｜ 删除自己的一个家，用 /homes 看现有名字",
+  "permission_level": "any",
+  "args": [
+    {
+      "name": "名字",
+      "type": "str"
+    }
+  ],
+  "args1": [
+    {
+      "name": "纯数字名字",
+      "type": "int"
+    }
+  ]
+}

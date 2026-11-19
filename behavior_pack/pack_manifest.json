@@ -1,0 +1,31 @@
+{
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "0a73319b-0a40-4989-98b4-1efb1d7b7256",
+      "version": [
+        0,
+        0,
+        4
+      ],
+      "description": ""
+    }
+  ],
+  "header": {
+    "uuid": "1ff442d3-3d84-4aa5-a9b5-bd3b711e32ad",
+    "version": [
+      0,
+      0,
+      4
+    ],
+    "description": "传送系统",
+    "name": "behavior_pack",
+    "min_engine_version": [
+      1,
+      18,
+      0
+    ]
+  },
+  "dependencies": [],
+  "format_version": 2
+}

@@ -1,0 +1,18 @@
+{
+  "format_version": "0.0.1",
+  "name": "tpahere",
+  "description": "用法：/tpahere 玩家名 ｜ 请求对方传送到你这里",
+  "permission_level": "any",
+  "args": [
+    {
+      "name": "玩家名",
+      "type": "str"
+    }
+  ],
+  "args1": [
+    {
+      "name": "玩家编号",
+      "type": "int"
+    }
+  ]
+}

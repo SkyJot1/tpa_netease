@@ -1,0 +1,19 @@
+{
+  "format_version": "0.0.1",
+  "name": "sethome",
+  "description": "用法：/sethome 或 /sethome 名字 ｜ 在脚下位置设置一个家（访客 1 个、成员 5 个、操作员不限）",
+  "permission_level": "any",
+  "args": [
+    {
+      "name": "名字（回车默认 home）",
+      "type": "str",
+      "default": "home"
+    }
+  ],
+  "args1": [
+    {
+      "name": "纯数字名字",
+      "type": "int"
+    }
+  ]
+}

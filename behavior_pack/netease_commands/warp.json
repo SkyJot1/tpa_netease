@@ -1,0 +1,18 @@
+{
+  "format_version": "0.0.1",
+  "name": "warp",
+  "description": "用法：/warp 名字 ｜ 传送到公共传送点，用 /warps 查看全部",
+  "permission_level": "any",
+  "args": [
+    {
+      "name": "名字",
+      "type": "str"
+    }
+  ],
+  "args1": [
+    {
+      "name": "纯数字名字",
+      "type": "int"
+    }
+  ]
+}

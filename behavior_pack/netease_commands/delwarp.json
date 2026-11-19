@@ -1,0 +1,18 @@
+{
+  "format_version": "0.0.1",
+  "name": "delwarp",
+  "description": "用法：/delwarp 名字 ｜ 删除公共传送点，仅操作员可用",
+  "permission_level": "any",
+  "args": [
+    {
+      "name": "名字",
+      "type": "str"
+    }
+  ],
+  "args1": [
+    {
+      "name": "纯数字名字",
+      "type": "int"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "format_version": "0.0.1",
+  "name": "tpcancel",
+  "description": "取消自己发出的传送请求",
+  "permission_level": "any",
+  "args": []
+}
