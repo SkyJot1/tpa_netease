@@ -1,7 +1,0 @@
-{
-  "format_version": "0.0.1",
-  "name": "warps",
-  "description": "查看全部公共传送点",
-  "permission_level": "any",
-  "args": []
-}

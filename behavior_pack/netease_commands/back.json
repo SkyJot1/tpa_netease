@@ -1,7 +1,0 @@
-{
-  "format_version": "0.0.1",
-  "name": "back",
-  "description": "回到上一次传送前的位置，或上次死亡的位置",
-  "permission_level": "any",
-  "args": []
-}

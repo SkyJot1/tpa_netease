@@ -1,7 +1,0 @@
-{
-  "format_version": "0.0.1",
-  "name": "homes",
-  "description": "查看自己所有的家",
-  "permission_level": "any",
-  "args": []
-}
